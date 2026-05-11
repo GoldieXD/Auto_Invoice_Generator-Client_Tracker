@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Build files
+dist/
+build/
+*.spec
+
+# Virtual environments
+venv/
+.env/
+
+# VSCode
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated invoices
+invoices/
